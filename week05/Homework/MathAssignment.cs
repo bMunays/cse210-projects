@@ -1,0 +1,37 @@
+using System;
+
+public class MathAssignment : Assignment
+{
+    private string _textbookSection;
+    private string _problems;
+
+    public MathAssignment(string studentName, string topic, string textBookSection, string problems) : base(studentName, topic)
+    {
+        _textbookSection = textBookSection;
+        _problems = problems;
+    }
+    public string GetTextBookSection()
+    {
+        return _textbookSection;
+    }
+
+    public void SetTextBookSection(string textbookSection)
+    {
+        _textbookSection = textbookSection;
+    }
+
+    public string GetProblems()
+    {
+        return _problems;
+    }
+
+    public void SetProblems(string problems)
+    {
+        _problems = problems;
+    }
+
+    public string GetHomeworkList()
+    {
+        return $"Section {_textbookSection} Problems {_problems}";
+    }
+}
