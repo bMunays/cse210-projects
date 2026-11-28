@@ -19,10 +19,10 @@ public class Activity
         Console.WriteLine($"Welcome to the {_name}.");
         Console.WriteLine($"{_description}");
 
-        Console.Write("How long in seconds would you like for your session? ");
+        Console.Write("\nHow long in seconds would you like for your session? ");
         _duration = int.Parse(Console.ReadLine());
 
-        Console.Write("Get ready ");
+        Console.Write("\nGet ready ");
         ShowSpinner(5);
     }
 
