@@ -13,9 +13,18 @@ class Program
         Square square = new Square("Blue", 2);
         shapes.Add(square);
 
-        string color = square.GetColor();
-        double area = square.GetArea();
+        Rectangle rectangle = new Rectangle("Red", 2, 4);
+        shapes.Add(rectangle);
 
-        Console.WriteLine($"Color: {color}, Area: {area}");
+        Circle circle = new Circle("Green", 5);
+        shapes.Add(circle);
+
+        foreach (Shape shape in shapes)
+        {
+            string color = shape.GetColor();
+            double area = shape.GetArea();
+
+            Console.WriteLine($"Color: {color}, Area: {area}");
+        }
     }
 }

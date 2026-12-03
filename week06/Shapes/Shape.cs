@@ -24,7 +24,7 @@ public class Shape
         _color = color;
     }
 
-    // Create a virtual method for GetArea(
+    // Create a virtual method for GetArea()
     public virtual double GetArea()
     {
         return -1;
