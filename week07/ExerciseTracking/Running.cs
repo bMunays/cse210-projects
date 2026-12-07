@@ -11,16 +11,16 @@ public class Running : Activity
 
     public override double GetDistance()
     {
-        return 0;
+        return _distance;
     }
 
     public override double GetSpeed()
     {
-        return 0;
+        return (_distance / GetLength()) * 60;
     }
 
     public override double GetPace()
     {
-        return 0;
+        return GetLength() / _distance;
     }
 }
