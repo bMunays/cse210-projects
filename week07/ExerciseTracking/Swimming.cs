@@ -10,16 +10,16 @@ public class Swimming : Activity
     }
     public override double GetDistance()
     {
-        return 0;
+        return (_laps * 50) / (1000 / 0.62);
     }
 
     public override double GetSpeed()
     {
-        return 0;
+        return GetDistance() / GetLength();
     }
 
     public override double GetPace()
     {
-        return 0;
+        return GetLength() / GetDistance();
     }
 }
